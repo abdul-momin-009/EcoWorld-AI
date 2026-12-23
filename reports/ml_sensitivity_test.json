@@ -1,0 +1,649 @@
+{
+  "model": "Random Forest Classifier",
+  "data_note": "All scenarios are synthetic EcoWorld simulation states.",
+  "baseline_month": 1,
+  "baseline_season": "Winter",
+  "event_tests": [
+    {
+      "event": "forest_fire",
+      "affected_biome": "Forest",
+      "before_prediction": "Normal",
+      "after_prediction": "Normal",
+      "before_confidence_percent": 97.75,
+      "after_confidence_percent": 83.18,
+      "probability_change_percentage_points": {
+        "Critical": 7.31,
+        "Normal": -14.57,
+        "Warning": 7.27
+      },
+      "forecast_changed": false,
+      "probabilities_changed": true
+    },
+    {
+      "event": "desert_drought",
+      "affected_biome": "Desert",
+      "before_prediction": "Normal",
+      "after_prediction": "Warning",
+      "before_confidence_percent": 67.05,
+      "after_confidence_percent": 86.59,
+      "probability_change_percentage_points": {
+        "Critical": 9.67,
+        "Normal": -64.36,
+        "Warning": 54.68
+      },
+      "forecast_changed": true,
+      "probabilities_changed": true
+    },
+    {
+      "event": "ocean_pollution",
+      "affected_biome": "Ocean",
+      "before_prediction": "Normal",
+      "after_prediction": "Warning",
+      "before_confidence_percent": 96.03,
+      "after_confidence_percent": 55.97,
+      "probability_change_percentage_points": {
+        "Critical": 9.38,
+        "Normal": -61.48,
+        "Warning": 52.1
+      },
+      "forecast_changed": true,
+      "probabilities_changed": true
+    },
+    {
+      "event": "grassland_overgrazing",
+      "affected_biome": "Grassland",
+      "before_prediction": "Normal",
+      "after_prediction": "Normal",
+      "before_confidence_percent": 99.51,
+      "after_confidence_percent": 83.57,
+      "probability_change_percentage_points": {
+        "Critical": 1.84,
+        "Normal": -15.94,
+        "Warning": 14.09
+      },
+      "forecast_changed": false,
+      "probabilities_changed": true
+    },
+    {
+      "event": "wetland_drying",
+      "affected_biome": "Wetland",
+      "before_prediction": "Normal",
+      "after_prediction": "Normal",
+      "before_confidence_percent": 99.97,
+      "after_confidence_percent": 99.73,
+      "probability_change_percentage_points": {
+        "Critical": 0.05,
+        "Normal": -0.24,
+        "Warning": 0.19
+      },
+      "forecast_changed": false,
+      "probabilities_changed": true
+    }
+  ],
+  "seasonal_tests": [
+    {
+      "simulation_month": 2,
+      "season": "Winter",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Mountain",
+        "Ocean",
+        "Wetland"
+      ],
+      "probability_changes_percentage_points": {
+        "Mountain": {
+          "Critical": -0.27,
+          "Normal": 0.28,
+          "Warning": 0.0
+        },
+        "Forest": {
+          "Critical": -0.31,
+          "Normal": 2.0,
+          "Warning": -1.68
+        },
+        "Desert": {
+          "Critical": 0.35,
+          "Normal": 2.86,
+          "Warning": -3.22
+        },
+        "Ocean": {
+          "Critical": 0.0,
+          "Normal": 0.28,
+          "Warning": -0.28
+        },
+        "Grassland": {
+          "Critical": -0.28,
+          "Normal": 0.25,
+          "Warning": 0.02
+        },
+        "Wetland": {
+          "Critical": 0.0,
+          "Normal": 0.01,
+          "Warning": -0.01
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 3,
+      "season": "Spring",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Mountain",
+        "Ocean",
+        "Wetland"
+      ],
+      "probability_changes_percentage_points": {
+        "Mountain": {
+          "Critical": 0.02,
+          "Normal": -0.03,
+          "Warning": 0.0
+        },
+        "Forest": {
+          "Critical": -0.01,
+          "Normal": -0.07,
+          "Warning": 0.07
+        },
+        "Desert": {
+          "Critical": 0.09,
+          "Normal": 0.98,
+          "Warning": -1.07
+        },
+        "Ocean": {
+          "Critical": -0.05,
+          "Normal": 0.84,
+          "Warning": -0.79
+        },
+        "Grassland": {
+          "Critical": 0.01,
+          "Normal": -0.1,
+          "Warning": 0.09
+        },
+        "Wetland": {
+          "Critical": 0.0,
+          "Normal": -0.04,
+          "Warning": 0.03
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 4,
+      "season": "Spring",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Ocean",
+        "Wetland"
+      ],
+      "probability_changes_percentage_points": {
+        "Forest": {
+          "Critical": 0.04,
+          "Normal": -0.03,
+          "Warning": -0.01
+        },
+        "Desert": {
+          "Critical": -0.1,
+          "Normal": -1.33,
+          "Warning": 1.43
+        },
+        "Ocean": {
+          "Critical": 0.0,
+          "Normal": 0.37,
+          "Warning": -0.37
+        },
+        "Grassland": {
+          "Critical": 0.0,
+          "Normal": 0.16,
+          "Warning": -0.16
+        },
+        "Wetland": {
+          "Critical": 0.0,
+          "Normal": 0.02,
+          "Warning": -0.03
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 5,
+      "season": "Spring",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Mountain",
+        "Ocean",
+        "Wetland"
+      ],
+      "probability_changes_percentage_points": {
+        "Mountain": {
+          "Critical": 0.0,
+          "Normal": 0.01,
+          "Warning": -0.01
+        },
+        "Forest": {
+          "Critical": 0.04,
+          "Normal": -0.1,
+          "Warning": 0.06
+        },
+        "Desert": {
+          "Critical": 0.33,
+          "Normal": 0.5,
+          "Warning": -0.84
+        },
+        "Ocean": {
+          "Critical": 0.0,
+          "Normal": 0.07,
+          "Warning": -0.07
+        },
+        "Grassland": {
+          "Critical": 0.0,
+          "Normal": -0.03,
+          "Warning": 0.03
+        },
+        "Wetland": {
+          "Critical": 0.0,
+          "Normal": 0.0,
+          "Warning": 0.01
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 6,
+      "season": "Summer",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Mountain",
+        "Ocean"
+      ],
+      "probability_changes_percentage_points": {
+        "Mountain": {
+          "Critical": 0.0,
+          "Normal": 0.01,
+          "Warning": 0.01
+        },
+        "Forest": {
+          "Critical": -0.06,
+          "Normal": -0.01,
+          "Warning": 0.07
+        },
+        "Desert": {
+          "Critical": 0.81,
+          "Normal": 7.33,
+          "Warning": -8.13
+        },
+        "Ocean": {
+          "Critical": 0.05,
+          "Normal": -0.69,
+          "Warning": 0.64
+        },
+        "Grassland": {
+          "Critical": -0.01,
+          "Normal": 0.04,
+          "Warning": -0.03
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 7,
+      "season": "Summer",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Mountain",
+        "Ocean"
+      ],
+      "probability_changes_percentage_points": {
+        "Mountain": {
+          "Critical": -0.02,
+          "Normal": 0.01,
+          "Warning": 0.0
+        },
+        "Forest": {
+          "Critical": 0.0,
+          "Normal": 0.01,
+          "Warning": -0.01
+        },
+        "Desert": {
+          "Critical": -0.32,
+          "Normal": -0.39,
+          "Warning": 0.71
+        },
+        "Ocean": {
+          "Critical": -0.01,
+          "Normal": 0.28,
+          "Warning": -0.27
+        },
+        "Grassland": {
+          "Critical": 0.0,
+          "Normal": 0.01,
+          "Warning": -0.01
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 8,
+      "season": "Summer",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Ocean"
+      ],
+      "probability_changes_percentage_points": {
+        "Forest": {
+          "Critical": 0.0,
+          "Normal": -0.01,
+          "Warning": 0.01
+        },
+        "Desert": {
+          "Critical": -0.25,
+          "Normal": -0.79,
+          "Warning": 1.03
+        },
+        "Ocean": {
+          "Critical": 0.0,
+          "Normal": -0.14,
+          "Warning": 0.14
+        },
+        "Grassland": {
+          "Critical": 0.0,
+          "Normal": -0.01,
+          "Warning": 0.01
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 9,
+      "season": "Autumn",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Ocean",
+        "Wetland"
+      ],
+      "probability_changes_percentage_points": {
+        "Forest": {
+          "Critical": 0.02,
+          "Normal": 0.09,
+          "Warning": -0.11
+        },
+        "Desert": {
+          "Critical": -0.85,
+          "Normal": -5.19,
+          "Warning": 6.05
+        },
+        "Ocean": {
+          "Critical": -0.01,
+          "Normal": -0.51,
+          "Warning": 0.52
+        },
+        "Grassland": {
+          "Critical": 0.03,
+          "Normal": -0.09,
+          "Warning": 0.05
+        },
+        "Wetland": {
+          "Critical": 0.0,
+          "Normal": 0.0,
+          "Warning": 0.01
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 10,
+      "season": "Autumn",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Ocean"
+      ],
+      "probability_changes_percentage_points": {
+        "Forest": {
+          "Critical": -0.02,
+          "Normal": 0.04,
+          "Warning": -0.01
+        },
+        "Desert": {
+          "Critical": 0.41,
+          "Normal": -1.2,
+          "Warning": 0.8
+        },
+        "Ocean": {
+          "Critical": 0.0,
+          "Normal": -0.74,
+          "Warning": 0.74
+        },
+        "Grassland": {
+          "Critical": 0.0,
+          "Normal": 0.03,
+          "Warning": -0.03
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 11,
+      "season": "Autumn",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Ocean"
+      ],
+      "probability_changes_percentage_points": {
+        "Forest": {
+          "Critical": -0.02,
+          "Normal": 0.0,
+          "Warning": 0.02
+        },
+        "Desert": {
+          "Critical": -0.29,
+          "Normal": 0.13,
+          "Warning": 0.14
+        },
+        "Ocean": {
+          "Critical": 0.0,
+          "Normal": -0.34,
+          "Warning": 0.35
+        },
+        "Grassland": {
+          "Critical": -0.01,
+          "Normal": -0.03,
+          "Warning": 0.05
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 12,
+      "season": "Winter",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Mountain",
+        "Ocean",
+        "Wetland"
+      ],
+      "probability_changes_percentage_points": {
+        "Mountain": {
+          "Critical": 0.0,
+          "Normal": 0.01,
+          "Warning": -0.01
+        },
+        "Forest": {
+          "Critical": -0.01,
+          "Normal": 0.11,
+          "Warning": -0.12
+        },
+        "Desert": {
+          "Critical": 0.88,
+          "Normal": -1.73,
+          "Warning": 0.86
+        },
+        "Ocean": {
+          "Critical": 0.0,
+          "Normal": 1.98,
+          "Warning": -1.99
+        },
+        "Grassland": {
+          "Critical": -0.02,
+          "Normal": -0.23,
+          "Warning": 0.25
+        },
+        "Wetland": {
+          "Critical": 0.0,
+          "Normal": 0.02,
+          "Warning": -0.02
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    },
+    {
+      "simulation_month": 13,
+      "season": "Winter",
+      "biomes_with_probability_changes": [
+        "Desert",
+        "Forest",
+        "Grassland",
+        "Ocean"
+      ],
+      "probability_changes_percentage_points": {
+        "Forest": {
+          "Critical": 0.0,
+          "Normal": 0.01,
+          "Warning": 0.0
+        },
+        "Desert": {
+          "Critical": 0.62,
+          "Normal": 0.2,
+          "Warning": -0.81
+        },
+        "Ocean": {
+          "Critical": 0.0,
+          "Normal": -1.13,
+          "Warning": 1.14
+        },
+        "Grassland": {
+          "Critical": 0.0,
+          "Normal": 0.01,
+          "Warning": -0.01
+        }
+      },
+      "any_probability_changed": true,
+      "predicted_conditions": {
+        "Mountain": "Normal",
+        "Forest": "Normal",
+        "Desert": "Normal",
+        "Ocean": "Normal",
+        "Grassland": "Normal",
+        "Wetland": "Normal"
+      }
+    }
+  ]
+}

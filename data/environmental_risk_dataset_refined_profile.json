@@ -1,0 +1,100 @@
+{
+  "dataset_name": "EcoWorld synthetic environmental risk dataset",
+  "rows": 28800,
+  "columns": [
+    "scenario_id",
+    "biome",
+    "month",
+    "season",
+    "river_water",
+    "temperature",
+    "water_availability",
+    "vegetation_health",
+    "wildlife_health",
+    "pollution",
+    "soil_moisture",
+    "water_quality",
+    "coral_health",
+    "grass_coverage",
+    "snowpack",
+    "snowfall",
+    "water_level",
+    "next_month_condition",
+    "future_event"
+  ],
+  "scenario_count": 400,
+  "biome_count": 6,
+  "missing_values_by_column": {
+    "scenario_id": 0,
+    "biome": 0,
+    "month": 0,
+    "season": 0,
+    "river_water": 0,
+    "temperature": 0,
+    "water_availability": 0,
+    "vegetation_health": 0,
+    "wildlife_health": 0,
+    "pollution": 0,
+    "soil_moisture": 14400,
+    "water_quality": 19200,
+    "coral_health": 24000,
+    "grass_coverage": 24000,
+    "snowpack": 24000,
+    "snowfall": 24000,
+    "water_level": 24000,
+    "next_month_condition": 0,
+    "future_event": 0
+  },
+  "duplicate_rows": 0,
+  "target_distribution": {
+    "Normal": 23314,
+    "Warning": 4196,
+    "Critical": 1290
+  },
+  "target_distribution_by_biome": {
+    "Desert": {
+      "Normal": 2388,
+      "Warning": 1781,
+      "Critical": 631
+    },
+    "Forest": {
+      "Normal": 4523,
+      "Critical": 163,
+      "Warning": 114
+    },
+    "Grassland": {
+      "Normal": 4683,
+      "Warning": 98,
+      "Critical": 19
+    },
+    "Mountain": {
+      "Normal": 3493,
+      "Warning": 1034,
+      "Critical": 273
+    },
+    "Ocean": {
+      "Normal": 4151,
+      "Warning": 538,
+      "Critical": 111
+    },
+    "Wetland": {
+      "Normal": 4076,
+      "Warning": 631,
+      "Critical": 93
+    }
+  },
+  "generation_seed": 42,
+  "months_per_scenario": 12,
+  "future_event_probability_assumption": 0.28,
+  "events_included": [
+    "forest_fire",
+    "desert_drought",
+    "ocean_pollution",
+    "grassland_overgrazing",
+    "wetland_drying",
+    "mountain_snowmelt"
+  ],
+  "data_origin": "Synthetic observations generated from the EcoWorld simulation. Not real-world environmental measurements.",
+  "target": "Condition label after one simulated month and a possible randomly generated environmental event.",
+  "feature_leakage_control": "Future event details are stored as metadata but are excluded from model features."
+}
